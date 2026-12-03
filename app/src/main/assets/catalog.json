@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-11-19T13:30:47Z",
+ "generated": "2026-12-03T05:20:18Z",
  "sources": [
   {
    "id": "us-ca-statewide",
@@ -197,26 +197,26 @@
    "st": "FL",
    "co": "Hillsborough",
    "kind": "static",
-   "url": "https://services.arcgis.com/apTfC6SUmnNfnxuF/arcgis/rest/services/Evacuation_Zones_2023/FeatureServer",
+   "url": "https://services.arcgis.com/apTfC6SUmnNfnxuF/arcgis/rest/services/EvacuationZones2026/FeatureServer",
    "layer": 0,
-   "layer_name": "Evacuation_Zones_2023",
+   "layer_name": "Evacuation Zones",
    "geometry": "polygon",
    "where": "1=1",
    "status_field": "",
    "name_field": "ZONE",
    "county_field": "",
    "refresh_min": 1440,
-   "features": 834,
-   "simplify": 0.0001,
+   "features": 5,
+   "simplify": 0.001,
    "bounds": [
-    27.6454,
-    -82.6502,
-    28.1476,
-    -82.1206
+    27.5752,
+    -82.7686,
+    28.1749,
+    -82.1492
    ],
    "note": "Pre-drawn surge zones, A goes first. No live status here; the county calls zones by letter.",
-   "last_edit": "2024-09-26",
-   "checked": "2026-11-19T13:30:47Z"
+   "last_edit": "2026-05-28",
+   "checked": "2026-12-03T05:20:18Z"
   },
   {
    "id": "us-fl-lee",
@@ -245,6 +245,34 @@
    "note": "Pre-drawn surge zones, A goes first. No live status here; the county calls zones by letter.",
    "last_edit": "2021-07-03",
    "checked": "2026-11-19T13:30:47Z"
+  },
+  {
+   "id": "us-fl-pinellas",
+   "title": "Pinellas County \u00b7 hurricane zones A to E",
+   "publisher": "Pinellas County",
+   "st": "FL",
+   "co": "Pinellas",
+   "kind": "static",
+   "url": "https://services.arcgis.com/f5HgUpxURgEzTccH/arcgis/rest/services/Evac_Levels_Dissolved/FeatureServer",
+   "layer": 0,
+   "layer_name": "PCEM_EvacZones_Dissolved",
+   "geometry": "polygon",
+   "where": "1=1",
+   "status_field": "",
+   "name_field": "EvacZone",
+   "county_field": "",
+   "refresh_min": 1440,
+   "features": 6,
+   "simplify": 0.0002,
+   "bounds": [
+    27.6118,
+    -82.8513,
+    28.1735,
+    -82.5354
+   ],
+   "note": "Pre-drawn surge zones, A goes first, with Mobile Home as its own zone. No live status here; the county calls zones by letter.",
+   "last_edit": "2026-09-01",
+   "checked": "2026-12-03T05:20:18Z"
   },
   {
    "id": "us-nc-statewide",

@@ -26,8 +26,9 @@ go to it.
 - Built and tested in California. Live zones for every US state Genasys
   Protect covers are under **US** ("Other states"). Beyond that, other places
   are there where public data was found: Oregon, British Columbia, hurricane
-  zones for two Florida counties, and North Carolina's coastal zones for 21
-  counties (lettered A to E, no live status; the county calls zones by letter).
+  zones for three Florida counties (Hillsborough, Lee and Pinellas), and North
+  Carolina's coastal zones for 21 counties (lettered A to E, no live status; the
+  county calls zones by letter). Pinellas also has a Mobile Home zone.
   If your state publishes evacuation zones and they are not here, point us at
   the data: https://github.com/takwerx/evac-zone/issues
 
